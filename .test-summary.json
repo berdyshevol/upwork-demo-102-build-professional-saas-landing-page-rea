@@ -1,0 +1,5 @@
+{
+  "total": 12,
+  "passing": 12,
+  "spec_files": ["tests/landing.spec.ts"]
+}
