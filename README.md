@@ -1,5 +1,10 @@
 # StockSense — Landing Page Demo
 
+## Live demo
+
+https://upwork-demo-102-build-professional.vercel.app
+
+
 A polished, responsive, dark-theme SaaS landing page for **StockSense**, a
 fictional real-time market-intelligence product for active traders. Built to
 demonstrate production-grade landing-page work: clean dark UI, accessible
